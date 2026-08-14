@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "0.3",
-  "apkUrl": "https://github.com/s-ricci/rroverdrive3d/releases/download/v0.3/RROverdrive3D.apk",
-  "notes": "Resa grafica: texture originali sui modelli, animazioni, scala corretta, terreno rifatto con vegetazione."
+  "versionCode": 4,
+  "versionName": "0.4",
+  "apkUrl": "https://github.com/s-ricci/rroverdrive3d/releases/download/v0.4/RROverdrive3D.apk",
+  "notes": "Guida touch: tieni premuto e il mech va verso il dito. Fix orientamento in movimento. Terreno migliorato."
 }
